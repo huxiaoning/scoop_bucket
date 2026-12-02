@@ -1,13 +1,13 @@
 {
-    "version": "2.0.2",
+    "version": "2.0.4",
     "description": "开源跨平台语音输入，把你的话变成可用的 AI Prompt",
     "homepage": "https://openless.top/",
     "license": "MIT",
     "notes": "用户数据目录 %USERPROFILE%\\.openless 已持久化到 Scoop persist，并在原路径创建 Junction",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/Open-Less/openless/releases/download/v2.0.2-tauri/OpenLess_2.0.2+build.20261115_x64-setup.exe#/dl.7z",
-            "hash": "f4245307042ada52feaf3f02dd48e14a665b09719d89539b9b2ae42ec893e526"
+            "url": "https://github.com/Open-Less/openless/releases/download/v2.0.4-tauri/OpenLess_2.0.4_x64-setup.exe#/dl.7z",
+            "hash": "90350efce7d45c01a34b4b34f5e75e2117e71bc80d78b1c5e971f8ea79445c79"
         }
     },
     "pre_install": "Remove-Item \"$dir\\`$PLUGINSDIR\", \"$dir\\uninstall.exe\" -Recurse -Force -ErrorAction SilentlyContinue",
