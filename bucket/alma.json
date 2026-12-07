@@ -1,0 +1,56 @@
+{
+    "version": "0.4.1782",
+    "description": "A powerful harness of its own, and the best herdr GUI. (junction-free data paths, auto-update disabled)",
+    "homepage": "https://alma.now",
+    "license": "Proprietary",
+    "notes": [
+        "与 extras/alma 的区别：ALMA_DATA_DIR 等环境变量直接指向 persist 真实路径。extras 清单将其指向 versioned 目录下的 junction，Alma 的 Go 后端（ncruces/go-sqlite3 WASM VFS）无法穿越 junction，导致 sqlite 打不开、后端崩溃循环、对话报 database is not open。",
+        "本清单通过 ALMA_AUTO_UPDATE=off 禁用内置自动更新，请使用 scoop update alma 升级。"
+    ],
+    "suggest": {
+        "herdr": "herdr"
+    },
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/yetone/alma-releases/releases/download/v0.4.1782/alma-0.4.1782-win-x64.exe#/dl.7z",
+            "hash": "ef3bb6d05e6c2edfc0b930441cdfcae5da6f8ec7e022e8d2c79b654efe32a959"
+        }
+    },
+    "pre_install": [
+        "Remove-Item \"$dir\\`$PLUGINSDIR\", \"$dir\\Uninstall*\" -Force -Recurse",
+        "if (!(Test-Path \"$persist_dir\\ui-prefs.json\")) { New-Item \"$dir\\ui-prefs.json\" | Out-Null }"
+    ],
+    "bin": "Alma.exe",
+    "shortcuts": [
+        [
+            "Alma.exe",
+            "Alma"
+        ]
+    ],
+    "env_set": {
+        "ALMA_DATA_DIR": "$persist_dir\\data",
+        "ALMA_PLUGINS_DIR": "$persist_dir\\plugins",
+        "ALMA_NATIVE_PREFS": "$persist_dir\\ui-prefs.json",
+        "ALMA_AUTO_UPDATE": "off"
+    },
+    "persist": [
+        "data",
+        "plugins",
+        "ui-prefs.json"
+    ],
+    "checkver": {
+        "url": "https://github.com/yetone/alma-releases/releases.atom",
+        "regex": "alma-releases/releases/tag/v([\\d.]+)"
+    },
+    "autoupdate": {
+        "architecture": {
+            "64bit": {
+                "url": "https://github.com/yetone/alma-releases/releases/download/v$version/alma-$version-win-x64.exe#/dl.7z"
+            }
+        },
+        "hash": {
+            "url": "$baseurl/latest.yml",
+            "regex": "(?s)$basename.*?sha512: $base64"
+        }
+    }
+}
