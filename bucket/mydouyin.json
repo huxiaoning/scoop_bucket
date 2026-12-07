@@ -1,5 +1,5 @@
 {
-    "version": "0.2.90",
+    "version": "0.2.93",
     "description": "开源原生抖音桌面客户端与红果短剧电脑版（Go + MyGo 非 Electron，免安卓模拟器，原生硬解，支持 TikTok、哔哩哔哩、YouTube、人人视频与 TVBox 影视模式）",
     "homepage": "https://github.com/margbug01/MyDouyin",
     "license": "Apache-2.0",
@@ -10,8 +10,8 @@
     ],
     "architecture": {
         "64bit": {
-            "url": "https://github.com/margbug01/MyDouyin/releases/download/v0.2.90/mydouyin-0.2.90-windows-amd64.tar.gz",
-            "hash": "d16ef7aa4b20235e7ebf14323d5cac58d4f1b2cde503fa7acc4df8fc4237ccfb"
+            "url": "https://github.com/margbug01/MyDouyin/releases/download/v0.2.93/mydouyin-0.2.93-windows-amd64.tar.gz",
+            "hash": "e4e025b92b0343c6a33893ed0a2145e1232bbee74508907a6288dc3f41b31d5c"
         }
     },
     "post_install": [
