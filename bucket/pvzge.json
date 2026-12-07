@@ -3,9 +3,8 @@
     "description": "An endless garden requires an endless defense! A rewritten Plants vs Zombies 2 PC port",
     "homepage": "https://pvzge.com/",
     "license": "Freeware",
-    "notes": "",
     "url": "https://github.com/Gzh0821/pvzg_site/releases/download/0.16.31/pvzge-0.16.31.zip",
-    "hash": "56ace20f0d432fea3bafce1161e92c76c7d830066a3168867bd70d9467d31739",
+    "hash": "5494ff25dd02ac96112772297dfe258ae653adbf3e291d25486a9e917d4137ae",
     "post_install": [
         "if (!(Test-Path \"$persist_dir\\com.pvzge.app\") -and (Test-Path \"$env:USERPROFILE\\com.pvzge.app\")) {",
         "    info \"Moving configs to persist directory...\"",
@@ -22,7 +21,7 @@
     "checkver": {
         "url": "https://api.github.com/repos/Gzh0821/pvzg_site/releases",
         "jsonpath": "$..browser_download_url",
-        "regex": "download/(?<version>[\\d.]+[a-zA-Z]?)/pvzge-.*?\\.(?<ext>(?:zip|exe))"
+        "regex": "download/(?<version>[\\d.]+[a-zA-Z]?)/pvzge-[\\d.]+[a-zA-Z]?\\.(?<ext>(?:zip|exe))"
     },
     "autoupdate": {
         "url": "https://github.com/Gzh0821/pvzg_site/releases/download/$matchVersion/pvzge-$matchVersion.$matchExt",
