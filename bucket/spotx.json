@@ -13,21 +13,30 @@
         [
             "run.ps1",
             "SpotXInstall"
-        ],
-        [
-            "Uninstall.bat",
-            "SpotXUninstall"
         ]
     ],
-    "shortcuts": [
-        [
-            "run.ps1",
-            "SpotXInstall"
-        ],
-        [
-            "Uninstall.bat",
-            "SpotXUninstall"
-        ]
+    "post_install": [
+        "$spotifyDir = @((Join-Path (Split-Path (Split-Path $dir)) 'spotify\\current'), \"$env:APPDATA\\Spotify\") | Where-Object { Test-Path -LiteralPath (Join-Path $_ 'Spotify.exe') } | Select-Object -First 1",
+        "if (-not $spotifyDir) {",
+        "    Write-Host 'Spotify 尚未安装，装好后执行 scoop update spotx -f 自动打补丁' -ForegroundColor Yellow",
+        "} elseif (Test-Path -LiteralPath \"$spotifyDir\\Apps\\xpui.bak\") {",
+        "    Write-Host 'Spotify 已打过补丁，跳过' -ForegroundColor Green",
+        "} elseif (Get-Process -Name Spotify -ErrorAction SilentlyContinue) {",
+        "    Write-Host 'Spotify 正在运行，关闭后执行 scoop update spotx -f' -ForegroundColor Yellow",
+        "} else {",
+        "    try {",
+        "        $shell = if (Get-Command pwsh.exe -ErrorAction SilentlyContinue) { 'pwsh.exe' } else { 'powershell.exe' }",
+        "        & $shell -NoProfile -NonInteractive -ExecutionPolicy Bypass -File \"$dir\\run.ps1\" -SpotifyPath $spotifyDir -new_theme -adsections_off -podcasts_on -block_update_on -defender_exclusions_off -no_pause",
+        "        if (Test-Path -LiteralPath \"$spotifyDir\\Apps\\xpui.bak\") { Write-Host 'Spotify 补丁已应用' -ForegroundColor Green } else { Write-Host '自动打补丁失败，手动执行 SpotXInstall 查看输出' -ForegroundColor Yellow }",
+        "    } catch {",
+        "        Write-Host ('自动打补丁失败: ' + $_.Exception.Message) -ForegroundColor Yellow",
+        "    }",
+        "}"
+    ],
+    "notes": [
+        "spotx 安装/更新时自动给 Scoop 版 Spotify 打补丁；Spotify 自身升级后补丁会被覆盖，执行 scoop update spotx -f 重新打。",
+        "手动打补丁：SpotXInstall -SpotifyPath \"$env:SCOOP\\apps\\spotify\\current\" -new_theme -adsections_off -podcasts_on -block_update_on -defender_exclusions_off -no_pause",
+        "恢复原版 Spotify：scoop uninstall spotify; scoop install spotify"
     ],
     "checkver": {
         "url": "https://github.com/SpotX-Official/SpotX/commits/main.atom",
