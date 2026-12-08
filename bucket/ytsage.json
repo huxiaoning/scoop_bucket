@@ -1,12 +1,12 @@
 {
-    "version": "5.6.5",
+    "version": "5.7.8",
     "description": "Modern YouTube downloader with a clean PySide6 interface built on yt-dlp: pick any video quality, extract audio, fetch subtitles, skip sponsor segments, and preview metadata before downloading.",
     "homepage": "https://github.com/oop7/YTSage",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/oop7/YTSage/releases/download/v5.6.5/YTSage-v5.6.5-portable.zip",
-            "hash": "4cb763788ba4de3f70d64f7b0e03f177b2d08ad410d19d7cd7f0ca6aeda69aa7"
+            "url": "https://github.com/oop7/YTSage/releases/download/v5.7.8/YTSage-v5.7.8-portable.zip",
+            "hash": "c31e907849cb5f61aeb1ea9e17d0518d4b1f18ad3bb61cec5cbeb774f0a2ba8a"
         }
     },
     "pre_install": [
