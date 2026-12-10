@@ -1,12 +1,12 @@
 {
-    "version": "3.12.2",
+    "version": "3.13.0",
     "description": "视频转字幕、字幕翻译、AI 配音与字幕烧录一站式桌面工具（妙幕） / Local video subtitle generation, translation, dubbing and burning tool",
     "homepage": "https://smartsub.linxiaodong.com/",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/buxuku/SmartSub/releases/download/v3.12.2/SmartSub_Windows_3.12.2_x64.exe#/dl.7z",
-            "hash": "d87bd769a89a7cdf69ca9a6b560fde6153ee1f0e15f613f199d32935e12b65c3"
+            "url": "https://github.com/buxuku/SmartSub/releases/download/v3.13.0/SmartSub_Windows_3.13.0_x64.exe#/dl.7z",
+            "hash": "535dda6310a6ad25b264858fa6d3a1b7715676ff03abbebe9eebe0f5875366e1"
         }
     },
     "pre_install": [
