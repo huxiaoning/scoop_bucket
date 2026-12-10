@@ -1,5 +1,5 @@
 {
-    "version": "8.2.7",
+    "version": "..",
     "description": "滴答清单（Dida365）：待办事项、日程安排与习惯打卡工具，支持多端同步",
     "homepage": "https://www.dida365.com/",
     "license": {
@@ -15,15 +15,15 @@
     "architecture": {
         "64bit": {
             "url": "https://www.dida365.com/static/getApp/download?type=win64#/dida_setup.exe",
-            "hash": "8341cf2b41e120c6fb906c47110bc75c2489ad3826ddee138e4ce5a9c5c6af4e"
+            "hash": "6e712e047bf645b3c2bad1eb57e03df1f15c6c1ae2f0ec062a63cb48896faaf0"
         },
         "32bit": {
             "url": "https://www.dida365.com/static/getApp/download?type=win#/dida_setup.exe",
-            "hash": "a6c9649f3c6860cdac81c5e099886903bee424d94ad1cfee5c99669dcfb585f1"
+            "hash": "f9986313a9ec24dbbff7004fb714325558042d7cd6259330a18b381a76c355f4"
         },
         "arm64": {
             "url": "https://www.dida365.com/static/getApp/download?type=win_arm64#/dida_setup.exe",
-            "hash": "8108781004a86f08f9db45487ba7f80ddcc6a5da045ad72b8718d711df0444e3"
+            "hash": "0e9a1d6f4a56ffac1139c15d7315c0f8a40def00f22a28075b5496cc5ce7c379"
         }
     },
     "pre_install": [
