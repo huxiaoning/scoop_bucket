@@ -64,8 +64,8 @@
             "$dll32 = '__DIR__\\UnimeTypeTsf32.dll'",
             "if (Test-Path -LiteralPath $dll64) { & \"$env:SystemRoot\\System32\\regsvr32.exe\" /u /s $dll64 }",
             "if ((Test-Path -LiteralPath $dll32) -and (Test-Path \"$env:SystemRoot\\SysWOW64\\regsvr32.exe\")) { & \"$env:SystemRoot\\SysWOW64\\regsvr32.exe\" /u /s $dll32 }",
-            "reg.exe delete 'HKLM\\SOFTWARE\\UnimeType' /f /reg:64 2>$null | Out-Null",
-            "reg.exe delete 'HKLM\\SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Uninstall\\UnimeType' /f /reg:64 2>$null | Out-Null",
+            "if (Test-Path 'HKLM:\\SOFTWARE\\UnimeType') { reg.exe delete 'HKLM\\SOFTWARE\\UnimeType' /f /reg:64 | Out-Null }",
+            "if (Test-Path 'HKLM:\\SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Uninstall\\UnimeType') { reg.exe delete 'HKLM\\SOFTWARE\\Microsoft\\Windows\\CurrentVersion\\Uninstall\\UnimeType' /f /reg:64 | Out-Null }",
             "'@",
             "$elevated = $elevated.Replace('__DIR__', $dirQ)",
             "$encoded = [Convert]::ToBase64String([Text.Encoding]::Unicode.GetBytes($elevated))",
@@ -73,9 +73,9 @@
             "if ($LASTEXITCODE -ne 0) { throw \"UnimeType input method unregistration failed (exit code $LASTEXITCODE)\" }"
         ]
     },
-    "post_install": [
+    "pre_install": [
         "$ErrorActionPreference = 'Stop'",
-        "# 用户数据在 %LOCALAPPDATA%\\UnimeType；接到 persist 后升级/卸载（不带 -p）不丢数据，与启动入口无关",
+        "# 用户数据在 %LOCALAPPDATA%\\UnimeType；在 regsvr32 注册输入法之前先接到 persist（注册时 TSF DLL 会写 tsf.log），升级/卸载（不带 -p）不丢数据",
         "$target = \"$persist_dir\\LocalAppData\"",
         "$link = \"$env:LOCALAPPDATA\\UnimeType\"",
         "if (-not (Test-Path $target)) { New-Item $target -ItemType Directory -Force | Out-Null }",
