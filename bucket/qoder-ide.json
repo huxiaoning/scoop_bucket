@@ -1,12 +1,12 @@
 {
-    "version": "1.25.1",
+    "version": "1.44.1",
     "description": "AI-powered development environment with intelligent code completion, generation, and agents",
     "homepage": "https://qoder.com",
     "license": "Proprietary",
     "architecture": {
         "64bit": {
-            "url": "https://download.qoder.com/release/1.25.1/QoderIDEUserSetup-x64.exe#/setup.exe",
-            "hash": "e4f2ad5edc1dfd8cb587bdfc6a66e1dc491d65680d6020ccb1c1fe39c19ec6dd"
+            "url": "https://download.qoder.com/release/1.44.1/QoderIDEUserSetup-x64.exe#/setup.exe",
+            "hash": "2927dcd1cbcbf0bd8bd8d733659a4d1936703e90f2e80fb033b330886433bba5"
         }
     },
     "innosetup": true,
