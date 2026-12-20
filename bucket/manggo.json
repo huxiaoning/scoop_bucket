@@ -1,12 +1,12 @@
 {
-    "version": "1.4.1",
+    "version": "1.4.2",
     "description": "A desktop translation and screenshot OCR assistant for academic reading, web browsing, and cross-language communication.",
     "homepage": "https://manggo.pylogmon.cn/",
     "license": "Proprietary",
     "architecture": {
         "64bit": {
-            "url": "https://gitcode.com/Pylogmon/Manggo/releases/download/1.4.1/manggo-setup-1.4.1-amd64.exe#/dl.7z",
-            "hash": "4f29c4494113296d2f79c810a169f6fa3ee4db0e4f495662346369ba66ee10b6"
+            "url": "https://gitcode.com/Pylogmon/Manggo/releases/download/1.4.2/manggo-setup-1.4.2-amd64.exe#/dl.7z",
+            "hash": "47fc64d7798c7b78eebe6ed4cb99932a1cb4f83ffa0135da46ac950da96ba0ab"
         }
     },
     "shortcuts": [
