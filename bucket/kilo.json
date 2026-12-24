@@ -1,5 +1,5 @@
 {
-    "version": "7.11.2",
+    "version": "7.11.3",
     "description": "Open-source terminal AI coding agent from Kilo Code, with 500+ models, BYOK support and sandboxed auto mode.",
     "homepage": "https://kilo.ai/cli",
     "license": "MIT",
@@ -15,12 +15,12 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://registry.npmjs.org/@kilocode/cli-windows-x64/-/cli-windows-x64-7.11.2.tgz",
-            "hash": "sha512:704ae6f3b882de84dd102143e9b597cbb83edad20c09f7e2e717576b6a1c5cfdc0cb22469b79fdc727ea7d35ab6548407e9a0ac8f89cd8edfce1d8b0f9047cbb"
+            "url": "https://registry.npmjs.org/@kilocode/cli-windows-x64/-/cli-windows-x64-7.11.3.tgz",
+            "hash": "sha512:b58153dcdcd8a926da45679441bbd3ae71d5b066303e49d372174efd3995009c768394177f8bd78794e24d56ccf8e7c6048b4398125a7cd5013925f4f6fcd483"
         },
         "arm64": {
-            "url": "https://registry.npmjs.org/@kilocode/cli-windows-arm64/-/cli-windows-arm64-7.11.2.tgz",
-            "hash": "sha512:c6353031354e1f404366125d7dc8fd0636464ca028fa0816f1aab819114108d51653ae41d5ec7aeaefab6e588adc533cab7b41bfee7db9df55da44fc119a0e6b"
+            "url": "https://registry.npmjs.org/@kilocode/cli-windows-arm64/-/cli-windows-arm64-7.11.3.tgz",
+            "hash": "sha512:e0a07d0142a5b490b7a0479d39a4270500762fc1f4d665f6fa5bdb1fff2bb2fe72fd0f6c3dbd24dd4774533b2776290d38d1b0c4f6b2c6e7de0948f19abafda6"
         }
     },
     "extract_dir": "package\\bin",
