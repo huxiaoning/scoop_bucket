@@ -1,5 +1,5 @@
 {
-    "version": "8.0.0122",
+    "version": "8.0.0123",
     "license": {
         "identifier": "Freeware",
         "url": "https://www.xshell.com/docs/ver8_free_eula.pdf"
@@ -7,8 +7,8 @@
     "description": "Effortless File Transfers Over A Network",
     "homepage": "https://www.xshell.com/free-for-home-school/",
     "depends": "isx",
-    "url": "https://cdn.netsarang.net/50668712/Xftp-8.0.0122p.exe#/installer.exe",
-    "hash": "02df80f46fa9edca60f25bf9ce27f9a64c6218f9af8835cb8ca14d651c75844c",
+    "url": "https://cdn.netsarang.net/c9939901/Xftp-8.0.0123p.exe#/installer.exe",
+    "hash": "9a267d0ea50d5db5b3f9ea59b38f7a2fead0d1750f45598732e29e50345ec657",
     "checkver": {
         "script": [
             "$dl_url = 'https://cdn.netsarang.net/v8/Xftp-latest-p'",
