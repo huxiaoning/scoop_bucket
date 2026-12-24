@@ -1,5 +1,5 @@
 {
-    "version": "2026.1224.11",
+    "version": "2026.1225.1",
     "description": "让 AI 智能体（MCP）操控你的 iPhone 或 Android 手机，每一步都由你确认：macOS、Windows、Linux 上的任意 MCP Agent 或 Pinky 自身都能直接在手机上操作",
     "homepage": "https://github.com/DIYgod/pinky",
     "license": "Apache-2.0",
@@ -14,8 +14,8 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://github.com/DIYgod/pinky/releases/download/v2026.1224.11/pinky-2026.1224.11-windows-amd64.zip",
-            "hash": "bf1c322a6aab333af9ea4cae7ecccb3e8730e305c2a97b3c5bb973c96eab326d"
+            "url": "https://github.com/DIYgod/pinky/releases/download/v2026.1225.1/pinky-2026.1225.1-windows-amd64.zip",
+            "hash": "06e9ff96faf0d6287e195191993cba418b8fbc4cf1c87799e8cf47a36d68544a"
         }
     },
     "bin": [
