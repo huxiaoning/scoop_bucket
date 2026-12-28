@@ -17,6 +17,13 @@
             "AI Toolbox"
         ]
     ],
+    "post_uninstall": [
+        "# 应用默认开启开机自启，会写入 HKCU Run；scoop update 也会执行 post_uninstall（此时 $old_version 有值），只在真正卸载时清理",
+        "if (-not $old_version) {",
+        "    Remove-ItemProperty -Path 'HKCU:\\Software\\Microsoft\\Windows\\CurrentVersion\\Run' -Name 'AI Toolbox' -ErrorAction SilentlyContinue",
+        "    Remove-ItemProperty -Path 'HKCU:\\Software\\Microsoft\\Windows\\CurrentVersion\\Explorer\\StartupApproved\\Run' -Name 'AI Toolbox' -ErrorAction SilentlyContinue",
+        "}"
+    ],
     "checkver": "github",
     "autoupdate": {
         "architecture": {
