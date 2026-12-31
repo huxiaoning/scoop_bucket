@@ -1,16 +1,16 @@
 {
-    "version": "0.6.16",
+    "version": "0.6.17",
     "description": "A free desktop terminal for running several coding agents at once, with a sidebar that shows each agent's state and one key to jump to the one waiting on you.",
     "homepage": "https://quanticstudios.github.io/pitwall/",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/quanticstudios/pitwall/releases/download/v0.6.16/pitwall_windows_amd64.zip",
-            "hash": "9060c45fee8dce6e319a8c1ac790661b45534dc549a5ce430e76b510ec6f6e8a"
+            "url": "https://github.com/quanticstudios/pitwall/releases/download/v0.6.17/pitwall_windows_amd64.zip",
+            "hash": "98d613d56d989d3b4e58b0bed01f55b8ceaa271a2e7a2940bda4a275b84028ea"
         },
         "arm64": {
-            "url": "https://github.com/quanticstudios/pitwall/releases/download/v0.6.16/pitwall_windows_arm64.zip",
-            "hash": "2e321dbdc4d573abdff4fef1cb55f255472800a6225c2c2e40104abecb1468ef"
+            "url": "https://github.com/quanticstudios/pitwall/releases/download/v0.6.17/pitwall_windows_arm64.zip",
+            "hash": "f5c69fc213221e85d280ca4a72684f193ed2e735780cf672589d4c831097fa86"
         }
     },
     "bin": "pitwall.exe",
