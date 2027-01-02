@@ -1,11 +1,11 @@
 {
-    "version": "0.65.12",
+    "version": "0.65.13",
     "description": "Specification-first Agent OS for replayable AI coding workflows.",
     "homepage": "https://github.com/Q00/ouroboros",
     "license": "MIT",
     "depends": "python",
-    "url": "https://github.com/Q00/ouroboros/releases/download/v0.65.12/ouroboros_ai-0.65.12-py3-none-any.whl",
-    "hash": "5eb57cb02eaae2c93be1ae179f4d5963c7da0d75a95452f0a0faf061fd191681",
+    "url": "https://github.com/Q00/ouroboros/releases/download/v0.65.13/ouroboros_ai-0.65.13-py3-none-any.whl",
+    "hash": "dc52b88ca3260508d53912c4655f28a5b7f28e31c1c7dde2ca4dd1f253ee3c9e",
     "installer": {
         "script": [
             "& (Join-Path (appdir python) 'current\\python.exe') -m venv (Join-Path $dir 'venv')",
