@@ -1,12 +1,12 @@
 {
-    "version": "67159f728daec7b760012ffed871a078235c73c8",
+    "version": "c50c4b77c5a98b34e52263a1036ffe1bf4e93023",
     "description": "UNG220Z（九联/Unionman 中国移动光猫）凭据提取工具：经 Telnet 读取设备配置库，找回 Web/Telnet/PPPoE/WiFi/root 口令，仅限自有设备",
     "homepage": "https://github.com/Hut-hzf/ung220z-tool",
     "license": "MIT",
     "depends": "python312",
-    "url": "https://github.com/Hut-hzf/ung220z-tool/archive/67159f728daec7b760012ffed871a078235c73c8.zip",
-    "hash": "34c34dd4db65d0abcc8bc9ac1407a28f3356b9da8efad6d0cf10622a038aa55b",
-    "extract_dir": "ung220z-tool-67159f728daec7b760012ffed871a078235c73c8",
+    "url": "https://github.com/Hut-hzf/ung220z-tool/archive/c50c4b77c5a98b34e52263a1036ffe1bf4e93023.zip",
+    "hash": "b34ef38811aaa7b5ab201c483a66e0e69a7c1c798cecb8c9e4ff533374ef880c",
+    "extract_dir": "ung220z-tool-c50c4b77c5a98b34e52263a1036ffe1bf4e93023",
     "persist": "logs",
     "installer": {
         "script": [
