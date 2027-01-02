@@ -1,5 +1,5 @@
 {
-    "version": "0.4.3278",
+    "version": "0.4.3291",
     "description": "A powerful harness of its own, and the best herdr GUI. (junction-free data paths; ALMA_AUTO_UPDATE does not stop Windows self-update)",
     "homepage": "https://alma.now",
     "license": "Proprietary",
@@ -13,8 +13,8 @@
     },
     "architecture": {
         "64bit": {
-            "url": "https://github.com/yetone/alma-releases/releases/download/v0.4.3278/alma-0.4.3278-win-x64.exe#/dl.7z",
-            "hash": "sha512:66c10e0e445e0ea0b0451b3727d1824c2030c04b1c63309cd3292a86aab90c6876ed4dc0bd8bdc9a16429b4b899bb9fe214db702676df9cae64692be6cd045fb"
+            "url": "https://github.com/yetone/alma-releases/releases/download/v0.4.3291/alma-0.4.3291-win-x64.exe#/dl.7z",
+            "hash": "sha512:65496b214bd72a259d0d86e3a978c937c0d20414c38db8afbf9513a15e1d9305aed3562d29f0bc8641b285e4e16fd362da77a83a49cec737e459c261d541a419"
         }
     },
     "pre_install": [
