@@ -1,5 +1,5 @@
 {
-    "version": "0.1.0-rc.2052",
+    "version": "0.1.0-rc.2053",
     "description": "Free AI coding agent desktop app for building websites, apps and software in local folders, with no API key, subscription or credit card required.",
     "homepage": "https://freecode.sh/",
     "license": {
@@ -14,8 +14,8 @@
     ],
     "architecture": {
         "64bit": {
-            "url": "https://releases.freecode.sh/native/desktop/releases/v0.1.0-rc.2052/freecode-desktop-0.1.0-rc.2052-windows-x64.zip",
-            "hash": "00d8389b10d23d23baed608ade147ff98227f74482d07dd965e9061a9636e0e0"
+            "url": "https://releases.freecode.sh/native/desktop/releases/v0.1.0-rc.2053/freecode-desktop-0.1.0-rc.2053-windows-x64.zip",
+            "hash": "38590fdafaa85daa4d507f1cbd89f3758da0b5627064057b59a9f095c346e70b"
         }
     },
     "bin": "freecode.exe",
